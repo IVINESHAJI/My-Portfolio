@@ -2,11 +2,38 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="./public/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfolio</title>
+    <title>Ivine Shaji Kakkanat — Information Security Administrator</title>
+    <meta
+      name="description"
+      content="Portfolio and interactive security dossier of Ivine Shaji Kakkanat — Information Security Administrator specializing in Cloud Security Posture Management, Offensive AI Security, Red Teaming, and Security Architecture Reviews."
+    />
+    <meta property="og:title" content="Ivine Shaji Kakkanat — Information Security Administrator" />
+    <meta
+      property="og:description"
+      content="Cloud Security Posture Management, Offensive AI Security, Red Teaming, Data Governance, and Security Architecture Reviews."
+    />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          if (saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
   </head>
-  <body>
+  <body class="bg-[#FAFAFA] text-zinc-950 dark:bg-[#09090B] dark:text-zinc-100 antialiased selection:bg-blue-600 selection:text-white">
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
